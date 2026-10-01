@@ -1,0 +1,8 @@
+[submodule "notebook"]
+	path = notebook
+	url = ./notebook
+	branch = verbose
+[submodule "predict"]
+	path = predict
+	url = ./predict
+	branch = main
