@@ -1,7 +1,7 @@
 {
   ".gemini/settings.json": {
-    "mtime": 1791552747.9690938,
-    "seen": 1791553054.6670704,
+    "mtime": 1791618671.2753093,
+    "seen": 1791619496.3489137,
     "ast_hash": "21dd47f6335d0e16dc04ff3549028348",
     "semantic_hash": "21dd47f6335d0e16dc04ff3549028348"
   },
@@ -90,10 +90,10 @@
     "semantic_hash": "465b7e9f69bfd158c850cdfbc7306818"
   },
   "rfr-sp-web/rfr_model/views.py": {
-    "mtime": 1791214899.0031686,
-    "seen": 1791553054.6671174,
-    "ast_hash": "6901980405ae787d4c8b89178a7cabf6",
-    "semantic_hash": "6901980405ae787d4c8b89178a7cabf6"
+    "mtime": 1791619421.6868358,
+    "seen": 1791619496.3489661,
+    "ast_hash": "b3825fec1e813bdd92c8ef1dfc225d21",
+    "semantic_hash": ""
   },
   "rfr-sp-web/sugar/__init__.py": {
     "mtime": 1771612801.417038,
@@ -174,8 +174,8 @@
     "semantic_hash": "29ebe873e47f9eb66bb2243437bf3563"
   },
   "rfr-sp-web/sugar/static/js/modals.js": {
-    "mtime": 1791618310.7059891,
-    "seen": 1791618429.8027778,
+    "mtime": 1791618655.3611987,
+    "seen": 1791619496.3490012,
     "ast_hash": "da8c1810a1d3caf226d8f8aa1942239d",
     "semantic_hash": ""
   },
@@ -204,8 +204,8 @@
     "semantic_hash": "d1b0eba01f6681fb7fd4fd027f477107"
   },
   "rfr-sp-web/sugar/views.py": {
-    "mtime": 1791618303.7649446,
-    "seen": 1791618429.8027935,
+    "mtime": 1791618655.362415,
+    "seen": 1791619496.3490167,
     "ast_hash": "8cb75804c49decee7906fe297e7c9750",
     "semantic_hash": ""
   },
@@ -240,14 +240,14 @@
     "semantic_hash": "dca816e22c6f4fbbe5fb5f5027ad8fb2"
   },
   "rfr-sp-web/sugar/tests.py": {
-    "mtime": 1791618338.9581704,
-    "seen": 1791618429.8027885,
+    "mtime": 1791618655.362415,
+    "seen": 1791619496.349012,
     "ast_hash": "50af641812d3c889e755ab0201bc4124",
     "semantic_hash": ""
   },
   "GEMINI.md": {
-    "mtime": 1791552747.9682226,
-    "seen": 1791618429.8028386,
+    "mtime": 1791618671.2763095,
+    "seen": 1791619496.3490314,
     "ast_hash": "82efb97a359f5c7290bf2513d14686be",
     "semantic_hash": ""
   },
@@ -288,8 +288,8 @@
     "semantic_hash": ""
   },
   "rfr-sp-web/sugar/templates/components/home_header.html": {
-    "mtime": 1791618289.936856,
-    "seen": 1791618429.8028538,
+    "mtime": 1791618655.3611987,
+    "seen": 1791619496.3490496,
     "ast_hash": "688dfaeeba3673a97d23c1f0ac4bc4ae",
     "semantic_hash": ""
   },
@@ -306,8 +306,8 @@
     "semantic_hash": ""
   },
   "rfr-sp-web/sugar/templates/components/login_modal.html": {
-    "mtime": 1791618286.0148308,
-    "seen": 1791618429.8028595,
+    "mtime": 1791618655.3611987,
+    "seen": 1791619496.3490562,
     "ast_hash": "6ee6c737e10db05ea939b031f3a95686",
     "semantic_hash": ""
   },
@@ -336,8 +336,8 @@
     "semantic_hash": ""
   },
   "rfr-sp-web/sugar/templates/home.html": {
-    "mtime": 1791618294.3828845,
-    "seen": 1791618429.8028684,
+    "mtime": 1791618655.362415,
+    "seen": 1791619496.3490844,
     "ast_hash": "06e827b998faff4e283ca5071ebaa370",
     "semantic_hash": ""
   },

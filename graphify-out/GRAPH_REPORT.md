@@ -1,7 +1,7 @@
 # Graph Report - RFR-Sugar-Price  (2026-10-10)
 
 ## Corpus Check
-- 43 files · ~115,552 words
+- 43 files · ~115,539 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 14 file(s) not represented in the graph (top: (none) 10, .ipynb 1, .tailwind 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a96facc0`
+- Built from commit: `eaacfa4c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
