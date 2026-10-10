@@ -1,17 +1,17 @@
 # Graph Report - RFR-Sugar-Price  (2026-10-10)
 
 ## Corpus Check
-- 43 files · ~115,539 words
+- 43 files · ~115,578 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 14 file(s) not represented in the graph (top: (none) 10, .ipynb 1, .tailwind 1)
 
 ## Summary
-- 5047 nodes · 20410 edges · 266 communities (158 shown, 108 thin omitted)
+- 5047 nodes · 20411 edges · 266 communities (158 shown, 108 thin omitted)
 - Extraction: 75% EXTRACTED · 25% INFERRED · 0% AMBIGUOUS · INFERRED: 5114 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `eaacfa4c`
+- Built from commit: `26dfe0d7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -476,8 +476,8 @@ Cohesion: 0.08
 Nodes (19): Z(), Re(), onRemove(), removeControl(), T(), cr(), G(), Gt() (+11 more)
 
 ### Community 52 - "pipeline.py"
-Cohesion: 0.14
-Nodes (8): clean_data(), forecast_future_data(), load_and_prepare_df(), merge_data(), plot_actual_vs_prediction_line(), train_model(), transform_data(), train_on_all_datasets_task()
+Cohesion: 0.13
+Nodes (9): clean_data(), forecast_future_data(), load_and_prepare_df(), merge_data(), plot_actual_vs_prediction_line(), plot_combined_forecast(), train_model(), transform_data() (+1 more)
 
 ### Community 53 - ".destroy"
 Cohesion: 0.09
@@ -552,8 +552,8 @@ Cohesion: 0.16
 Nodes (13): ta(), Vi(), Vl(), oa(), ft(), K(), Va(), al() (+5 more)
 
 ### Community 78 - "rfr_model/views.py"
-Cohesion: 0.12
-Nodes (6): training_complete_hook(), TrainingLock, plot_combined_forecast(), prediction_results_view(), start_training_view(), login_view()
+Cohesion: 0.14
+Nodes (4): training_complete_hook(), TrainingLock, start_training_view(), login_view()
 
 ### Community 79 - "$0"
 Cohesion: 0.08
@@ -632,8 +632,8 @@ Cohesion: 0.18
 Nodes (5): Migration, Migration, Migration, Migration, Migration
 
 ### Community 108 - "sugar/views.py"
-Cohesion: 0.15
-Nodes (7): get_model_paths(), prediction_table_view(), UploadedFile, dashboard_view(), delete_file(), download_file(), home()
+Cohesion: 0.13
+Nodes (8): get_model_paths(), prediction_results_view(), prediction_table_view(), UploadedFile, dashboard_view(), delete_file(), download_file(), home()
 
 ### Community 109 - ".scan_ifd"
 Cohesion: 0.50

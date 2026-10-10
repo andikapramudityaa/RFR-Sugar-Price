@@ -10469,7 +10469,7 @@
       "file_type": "code",
       "norm_label": "prediction_table_view()",
       "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L286"
+      "source_location": "L281"
     },
     {
       "id": "rfr_sp_web_sugar_models_uploadedfile_delete",
@@ -58953,7 +58953,7 @@
       "source_location": "L12"
     },
     {
-      "id": "rfr_sp_web_rfr_model_views_rationale_287",
+      "id": "rfr_sp_web_rfr_model_views_rationale_282",
       "label": "Generates and returns only the prediction table HTML based on the selected\u2026",
       "_origin": "ast",
       "community": 108,
@@ -58961,7 +58961,7 @@
       "file_type": "rationale",
       "norm_label": "generates and returns only the prediction table html based on the selected...",
       "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L287"
+      "source_location": "L282"
     },
     {
       "id": "rfr_sp_web_rfr_model_apps",
@@ -61018,7 +61018,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L235",
+      "source_location": "L230",
       "weight": 1.0
     },
     {
@@ -61042,7 +61042,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L300",
+      "source_location": "L295",
       "weight": 1.0
     },
     {
@@ -61054,7 +61054,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L316",
+      "source_location": "L311",
       "weight": 1.0
     },
     {
@@ -191210,7 +191210,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L286",
+      "source_location": "L281",
       "weight": 1.0
     },
     {
@@ -239713,14 +239713,14 @@
       "weight": 1.0
     },
     {
-      "source": "rfr_sp_web_rfr_model_views_rationale_287",
+      "source": "rfr_sp_web_rfr_model_views_rationale_282",
       "target": "rfr_sp_web_rfr_model_views_prediction_table_view",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L287",
+      "source_location": "L282",
       "weight": 1.0
     },
     {
@@ -301163,5 +301163,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "a96facc0a0030b83e9357d9eaadba5186f858956"
+  "built_at_commit": "eaacfa4c80faaa05b4bb0cea0848e4cc9cffe3f6"
 }
