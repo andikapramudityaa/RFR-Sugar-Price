@@ -1,8 +1,8 @@
 [submodule "notebook"]
 	path = rfr-sp-notebook
-	url = ./notebook
+	url = ./rfr-sp-notebook
 	branch = verbose
-[submodule "predict"]
+[submodule "web"]
 	path = rfr-sp-web
-	url = ./predict
+	url = ./rfr-sp-web
 	branch = main
