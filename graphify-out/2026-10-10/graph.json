@@ -10460,6 +10460,18 @@
       "source_location": "L11"
     },
     {
+      "id": "rfr_sp_web_rfr_model_views_prediction_results_view",
+      "label": "prediction_results_view()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 108,
+      "community_name": "sugar/views.py",
+      "file_type": "code",
+      "norm_label": "prediction_results_view()",
+      "source_file": "rfr-sp-web/rfr_model/views.py",
+      "source_location": "L84"
+    },
+    {
       "id": "rfr_sp_web_rfr_model_views_prediction_table_view",
       "label": "prediction_table_view()",
       "_callable": true,
@@ -44636,6 +44648,18 @@
       "source_location": "L337"
     },
     {
+      "id": "rfr_sp_web_rfr_model_pipeline_plot_combined_forecast",
+      "label": "plot_combined_forecast()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "pipeline.py",
+      "file_type": "code",
+      "norm_label": "plot_combined_forecast()",
+      "source_file": "rfr-sp-web/rfr_model/pipeline.py",
+      "source_location": "L506"
+    },
+    {
       "id": "rfr_sp_web_rfr_model_pipeline_train_model",
       "label": "train_model()",
       "_callable": true,
@@ -51848,30 +51872,6 @@
       "source_location": "L3"
     },
     {
-      "id": "rfr_sp_web_rfr_model_pipeline_plot_combined_forecast",
-      "label": "plot_combined_forecast()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "rfr_model/views.py",
-      "file_type": "code",
-      "norm_label": "plot_combined_forecast()",
-      "source_file": "rfr-sp-web/rfr_model/pipeline.py",
-      "source_location": "L506"
-    },
-    {
-      "id": "rfr_sp_web_rfr_model_views_prediction_results_view",
-      "label": "prediction_results_view()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "rfr_model/views.py",
-      "file_type": "code",
-      "norm_label": "prediction_results_view()",
-      "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L84"
-    },
-    {
       "id": "rfr_sp_web_rfr_model_views_start_training_view",
       "label": "start_training_view()",
       "_callable": true,
@@ -58964,6 +58964,17 @@
       "source_location": "L282"
     },
     {
+      "id": "rfr_sp_web_rfr_model_views_rationale_85",
+      "label": "Loads the pre-computed forecast and evaluation data for a given price_type and\u2026",
+      "_origin": "ast",
+      "community": 108,
+      "community_name": "sugar/views.py",
+      "file_type": "rationale",
+      "norm_label": "loads the pre-computed forecast and evaluation data for a given price_type and...",
+      "source_file": "rfr-sp-web/rfr_model/views.py",
+      "source_location": "L85"
+    },
+    {
       "id": "rfr_sp_web_rfr_model_apps",
       "label": "rfr_model/apps.py",
       "_origin": "ast",
@@ -59824,6 +59835,17 @@
       "source_location": "L428"
     },
     {
+      "id": "rfr_sp_web_rfr_model_pipeline_rationale_512",
+      "label": "Prepares historical and forecasted sugar prices data for client-side plotting\u2026",
+      "_origin": "ast",
+      "community": 52,
+      "community_name": "pipeline.py",
+      "file_type": "rationale",
+      "norm_label": "prepares historical and forecasted sugar prices data for client-side plotting...",
+      "source_file": "rfr-sp-web/rfr_model/pipeline.py",
+      "source_location": "L512"
+    },
+    {
       "id": "rfr_sp_web_rfr_model_pipeline_rationale_66",
       "label": "Cleans the raw dataset by melting, cleaning dates, cleaning prices, and filling\u2026",
       "_origin": "ast",
@@ -60135,17 +60157,6 @@
       "source_location": "L4"
     },
     {
-      "id": "rfr_sp_web_rfr_model_pipeline_rationale_512",
-      "label": "Prepares historical and forecasted sugar prices data for client-side plotting\u2026",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "rfr_model/views.py",
-      "file_type": "rationale",
-      "norm_label": "prepares historical and forecasted sugar prices data for client-side plotting...",
-      "source_file": "rfr-sp-web/rfr_model/pipeline.py",
-      "source_location": "L512"
-    },
-    {
       "id": "rfr_sp_web_rfr_model_views_rationale_24",
       "label": "Starts the model training task based on the provided price_type, ensuring only\u2026",
       "_origin": "ast",
@@ -60155,17 +60166,6 @@
       "norm_label": "starts the model training task based on the provided price_type, ensuring only...",
       "source_file": "rfr-sp-web/rfr_model/views.py",
       "source_location": "L24"
-    },
-    {
-      "id": "rfr_sp_web_rfr_model_views_rationale_85",
-      "label": "Loads the pre-computed forecast and evaluation data for a given price_type and\u2026",
-      "_origin": "ast",
-      "community": 78,
-      "community_name": "rfr_model/views.py",
-      "file_type": "rationale",
-      "norm_label": "loads the pre-computed forecast and evaluation data for a given price_type and...",
-      "source_file": "rfr-sp-web/rfr_model/views.py",
-      "source_location": "L85"
     },
     {
       "id": "rfr_sp_web_sugar_static_js_plotly_min_js_e_range",
@@ -60827,6 +60827,18 @@
       "context": "call",
       "source_file": "rfr-sp-web/rfr_model/pipeline.py",
       "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "rfr_sp_web_rfr_model_pipeline_plot_combined_forecast",
+      "target": "pandas",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "rfr-sp-web/rfr_model/pipeline.py",
+      "source_location": "L658",
       "weight": 1.0
     },
     {
@@ -301163,5 +301175,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "eaacfa4c80faaa05b4bb0cea0848e4cc9cffe3f6"
+  "built_at_commit": "26dfe0d722cb53ed9591b97c1c377d1c4fec1330"
 }
