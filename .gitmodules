@@ -1,7 +1,7 @@
 [submodule "rfr-sp-notebook"]
 	path = rfr-sp-notebook
 	url = https://github.com/andikapramudityaa/rfr-sp-notebook.git
-	branch = verbose
+	branch = main
 [submodule "rfr-sp-web"]
 	path = rfr-sp-web
 	url = https://github.com/andikapramudityaa/rfr-sp-web.git
