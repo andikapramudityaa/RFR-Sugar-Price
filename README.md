@@ -9,6 +9,23 @@
 
 This repository contains the code for sugar price prediction.
 
+### Screenshots
+
+#### Homepage
+Public sugar price prediction view featuring a Local/Premium sugar toggle, forecast summary metrics, province selector, and historical vs. forecast price chart.
+
+![Homepage](screenshot/Homepage.png)
+
+#### Dashboard
+Admin dashboard for managing datasets, triggering model retraining, and viewing prediction results by province.
+
+![Dashboard](screenshot/Dashboard.png)
+
+#### Dashboard Evaluation
+Model evaluation tab displaying the Train/Validation/Test split ratio, RMSE and MAPE metrics, and an actual vs. predicted price comparison chart.
+
+![Dashboard Evaluation](screenshot/Dasboard%20Evalulation.png)
+
 ### Project Structure
 
 *   **`rfr-sp-notebook/`**: Contains Jupyter notebooks (`.ipynb`) for data exploration, model training, and analysis.
@@ -57,6 +74,23 @@ python manage.py qcluster
 ## Bahasa Indonesia
 
 Repositori ini berisi kode untuk prediksi harga gula.
+
+### Tangkapan Layar
+
+#### Halaman Utama (Homepage)
+Tampilan publik prediksi harga gula yang dilengkapi pilihan jenis gula Lokal/Premium, ringkasan hasil prediksi, pemilih provinsi, serta grafik perbandingan harga historis dan prediksi.
+
+![Halaman Utama](screenshot/Homepage.png)
+
+#### Dashboard
+Halaman dashboard untuk mengelola dataset, melatih ulang (*retrain*) model, dan melihat hasil prediksi per provinsi.
+
+![Dashboard](screenshot/Dashboard.png)
+
+#### Evaluasi Model (Dashboard Evaluation)
+Tab evaluasi model yang menampilkan rasio pembagian data Train/Val/Test, metrik RMSE dan MAPE, serta grafik perbandingan harga aktual dan prediksi.
+
+![Evaluasi Model](screenshot/Dasboard%20Evalulation.png)
 
 ### Struktur Proyek
 
